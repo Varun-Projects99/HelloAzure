@@ -1,0 +1,16 @@
+trigger:
+- main
+
+pool:
+  vmImage: ubuntu-latest
+
+variables:
+  message: "Deployment Started"
+
+steps:
+- script: |
+    echo $(message)
+    echo "Simulated Deployment Stage"
+    echo "Artifact would be deployed here"
+    echo "Pipeline executed successfully"
+  displayName: 'Simulated Deployment'
